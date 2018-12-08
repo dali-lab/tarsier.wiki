@@ -25,6 +25,7 @@ __Teleportation is always disabled in the Matrix scene.__
 ## Switching Vision
 
 __Button__: Right Trackpad.
+
 __Usage__: Clicking the top half of the trackpad switches to human vision, and clicking the bottom half of the trackpad switches to tarsier vision.
 
 ## Teleportation
