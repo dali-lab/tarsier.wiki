@@ -24,18 +24,20 @@ __Teleportation is always disabled in the Matrix scene.__
 
 ## Switching Vision
 
-__Button__: Right Trackpad.
+__Button__: Right Trackpad
 
 __Usage__: Clicking the top half of the trackpad switches to human vision, and clicking the bottom half of the trackpad switches to tarsier vision.
 
 ## Teleportation
 
-__Button__: Right Trigger.
+__Button__: Right Trigger
+
 __Usage__: Pressing the trigger will display an arc going from the front of the controller. When the other end of the arc is on a valid surface to teleport on, the arc will turn blue. At this point, releasing the trigger will cause the player to teleport to that point.
 
 __Often, teleporting will result in the screen to look black. Try turning around- you may simply be looking right at a wall!__
 
 ## Switching Scenes
 
-__Button__: Left Trigger and Touchpad.
+__Button__: Left Trigger and Touchpad
+
 __Usage__: Pressing the trigger will pull up a menu displayed above the left controller. The menu will have the options, "Matrix," "Labyrinth," "Bornean Rainforest," and "Cancel." Clicking on the top or bottom half of the touchpad will change the highlighted choice, and pressing the trigger again will confirm the selection.
