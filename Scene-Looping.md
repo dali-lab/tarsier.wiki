@@ -11,6 +11,6 @@ When building for the Oculus Quest using VRTK, Camera Rig should be set to **OVR
 However, when testing a scene using the simulator, it should be set to **VRSimulator_CameraRig**
 ### Chunk
 This GameObject is what to build the grid out of. It should be set to a prefab that contains the whole scene.
-The first child of Chunk **must** be the floor of the scene, as this is what's used to determine Chunk's length and width.
+The first child of Chunk **must** be the floor of the scene, as this is what's used to determine Chunk's length and width. Make sure that Chunk's prefab has lighting directly baked onto it, so that the grid is lit when instantiated. ([See instructions here](https://github.com/dali-lab/tarsier/wiki/Baking-Light-onto-Prefabs))
 ### Grid Size
 This integer is the number of rows and columns of the grid. If odd, Camera Rig will be kept within the central tile. If even, Camera Rig will be kept within the center of the central four tiles.
