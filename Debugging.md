@@ -1,0 +1,1 @@
+* Watch out for the "Error Pause" tab in the console. If it is turned on, your scene/scripts will pause when an error is reached.
