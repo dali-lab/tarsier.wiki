@@ -4,4 +4,4 @@ The controller alias must also have a **VRTK_ControllerEvents** script attached 
 
 **Fade Speed** adjusts the time it takes for the highlights to fade in and out.
 The color fields adjust the highlight color for each button.
-In the **Highlight** field, place the Highlight prefab from the prefab folder.
+In the **HighlightObject** field, place the **Highlight** prefab from the prefab folder.
