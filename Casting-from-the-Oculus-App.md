@@ -8,3 +8,5 @@
 6. Click “This iPhone”.
 7. Click Start on your phone/tablet
 8. A message should pop up in the home screen on the Oculus asking for permission to cast. Click accept, and check the box if you don’t want to see the message again
+
+A difficulty we encountered was when there were multiple Oculuses in the room and multiple phones. There is no way to make sure that a certain tablet/phone is paired with a certain oculus if the account on all of the phones is the same. In a classroom setting, we suggest having a single oculus mapped to a single account, and having each tablet signed into a single account. 
