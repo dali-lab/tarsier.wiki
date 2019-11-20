@@ -1,22 +1,20 @@
 Scene switch panel
-    * REQUIRES EVENTSYSTEM (an object) TO WORK
-    * RightControllerScriptAlias needs UI pointer to interact with canvas
+   * REQUIRES EVENTSYSTEM (an object) TO WORK
+   * RightControllerScriptAlias needs UI pointer to interact with canvas
 
 LeftControllerScriptAlias
    * Attached scripts
        * Controller_Menu_Popup
-Vision: CenterEyeAnchor object of Oculus
-Tracks the center of the headset
-Where the vision changes are
-Depth of field
-Colorblind
-Scene Panel: SceneSwitchPanel object
-Popup panel for switching to different scenes
-	Children
-InstructionsL
-A series of canvases, each is a label of the button
-OculusTouchForQuestAndRiftS_Left
-Controller model for the left hand
+          * Vision: CenterEyeAnchor object of Oculus
+          * Tracks the center of the headset
+          * Where the vision changes are: Depth of field, Colorblind
+      * Scene Panel: SceneSwitchPanel object
+          * Popup panel for switching to different scenes
+Children
+* InstructionsL
+   * A series of canvases, each is a label of the button
+* OculusTouchForQuestAndRiftS_Left
+   * Controller model for the left hand
 
 RightControllerScriptAlias
 Attached scripts
