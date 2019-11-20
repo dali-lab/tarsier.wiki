@@ -1,7 +1,7 @@
 Two different kinds of katydids: katydid and katydid_tree
 * Katydid spawns on floor, moves around, not interactable
- * Katydid_tree spawns on saplings (location specified by transparent plane object called katydidtree_spawn), does not move around but has animation attached, grabbable
- * Bug spawn: Katydids randomly spawn on saplings across the forest environment
+    * Katydid_tree spawns on saplings (location specified by transparent plane object called katydidtree_spawn), does not move around but has animation attached, grabbable
+    * Bug spawn: Katydids randomly spawn on saplings across the forest environment
 * Script “Bug Spawn” : forest scene —> VRTK_Scripts/GameController
  * Bug wander: Katydids on the floor have scripts attached that makes them skuttle around
 Script “Bug Wander” attached to “katydid” prefab
