@@ -1,5 +1,3 @@
-### Casting using the Oculus App:
-
 1. Make sure your phone/tablet are both on the same wifi. Make sure your phone/tablet has bluetooth enabled
 2. In the Oculus app, make sure you are signed into the same account as the account you use to sign into the Oculus.
 3. Make sure you are in the home screen in the Oculus Quest.
